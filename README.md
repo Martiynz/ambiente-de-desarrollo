@@ -46,8 +46,8 @@ node index.js
 Los parámetros del envío están definidos en el código dentro del archivo `index.js`:
 
 ```javascript
-const pesoPaquete = 10; // en libras
-const distanciaEnvio = 75; // en kilómetros
+const pesoPaquete = 10;
+const distanciaEnvio = 50;
 ```
 
 Modifica estos valores según necesites para diferentes cálculos.
@@ -57,17 +57,16 @@ Modifica estos valores según necesites para diferentes cálculos.
 ```
 === CALCULADORA DE COSTO DE ENVÍO ===
 
-📦 Parámetros del envío:
+Parámetros del envío:
    Peso del paquete: 10 LB
-   Distancia: 75 km
+   Distancia: 50 km
 
-💰 Desglose de costos:
+Desglose de costos:
 Costo base: L50.00
 Recargo por peso: L100.00
-Recargo por distancia: L250.00
-Costo total: L400.00
+Costo total: L150.00
 
-📅 Fecha estimada de entrega: 2025-01-10
+Fecha estimada de entrega: 2025-11-01
 ```
 
 ## Tecnologías Utilizadas
