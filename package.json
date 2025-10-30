@@ -1,0 +1,17 @@
+{
+  "name": "calculadora-costo-envio",
+  "version": "1.0.0",
+  "description": "Programa de línea de comando para calcular el costo de envío de paquetes",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["envio", "logistica", "costo", "calculadora"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "colors": "^1.4.0"
+  }
+}
